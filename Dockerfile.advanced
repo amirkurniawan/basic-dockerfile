@@ -1,0 +1,11 @@
+# Advanced Dockerfile with argument support
+# Project: https://roadmap.sh/projects/basic-dockerfile
+
+# Use Alpine Linux as base image
+FROM alpine:latest
+
+# Default name if not provided
+ENV NAME="Captain"
+
+# Print greeting with the name
+CMD echo "Hello, ${NAME}!"
